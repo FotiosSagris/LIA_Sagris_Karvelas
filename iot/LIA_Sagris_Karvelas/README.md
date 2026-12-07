@@ -40,8 +40,8 @@ Lines 41-47: Adds a new row to data/switches.csv whenever the light turns on
 | C2 |Trigger 2 on switches by covering and uncovering sensor |Each switch details shows in data/switches.csv |all the switches are documented in the csv file|yes|
 
 ## Limits and what we learned
-One honest limit:
+One honest limit: We dont think there is a limit to our project, but there could be a potential fault if the LED is close to the LDR. That can break the system.
 
-Foti:
+Foti:Using 2 limits (to turn on and turn off) instead of a single cutoff keeps the lamp from flickering when light levels hover near the boundary or when the LED slightly illuminates the sensor.
 
-Kosta:
+Kosta: Running app.py and project.py together shows how a sensor reading moves from Arduino into Python. Also, how values can show up on the browser dashboard.
