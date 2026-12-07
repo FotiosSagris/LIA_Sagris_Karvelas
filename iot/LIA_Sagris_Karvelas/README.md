@@ -47,3 +47,5 @@ Foti:Using 2 limits (to turn on and turn off) instead of a single cutoff keeps t
 Kosta: Running app.py and project.py together shows how a sensor reading moves from Arduino into Python. Also, how values can show up on the browser dashboard.
 
 Github: https://github.com/FotiosSagris/LIA_Sagris_Karvelas
+
+Video Proof: https://youtube.com/shorts/NUK43c2gQN8
