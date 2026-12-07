@@ -45,3 +45,5 @@ One honest limit: We dont think there is a limit to our project, but there could
 Foti:Using 2 limits (to turn on and turn off) instead of a single cutoff keeps the lamp from flickering when light levels hover near the boundary or when the LED slightly illuminates the sensor.
 
 Kosta: Running app.py and project.py together shows how a sensor reading moves from Arduino into Python. Also, how values can show up on the browser dashboard.
+
+Github: https://github.com/FotiosSagris/LIA_Sagris_Karvelas
