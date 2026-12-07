@@ -1,9 +1,9 @@
-Quick Guide check 2026-11-27 16:03:24 host FotiKosta-pi
+Quick Guide check 2026-11-30 16:02:58 host FotiKosta-pi
 1 PASS  the MQTT broker answers                  localhost:1883
 2 PASS  project.py is running                    "Smart night light"  status online
 3 PASS  values arrive, again and again           lamp, light, switches
 4 PASS  the hardware is real                     UNO R4 WiFi on /dev/ttyACM0
-5 PASS  the dashboard answers                    localhost 200, 192.168.4.68 200
-6 PASS  the dashboard has the values             lamp=OFF, light=75.2, switches=0
+5 PASS  the dashboard answers                    localhost 200, 192.168.0.156 200
+6 PASS  the dashboard has the values             lamp=OFF, light=67, switches=1
 7 PASS  control 'margin' reaches the project     200 heard ['margin:5']
-RESULT 7/7  project "Smart night light"  board: UNO R4 WiFi on /dev/ttyACM0  host FotiKosta-pi  2026-11-27 16:03
+RESULT 7/7  project "Smart night light"  board: UNO R4 WiFi on /dev/ttyACM0  host FotiKosta-pi  2026-11-30 16:03
